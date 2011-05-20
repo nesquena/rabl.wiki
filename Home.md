@@ -3,3 +3,4 @@ For now you probably want to read the [README](https://github.com/nesquena/rabl/
 ###Table of contents
 * [[Syntax Support]]
 * [[Set up rabl for Ruby on Rails]]
+* [[Tips and Tricks]]
