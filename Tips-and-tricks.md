@@ -11,6 +11,7 @@ object false
 node(:foo) { @foo }
 node(:pop) { @pop }
 ```
+If @foo is a more complex object, I wonder how you can just specific which of its attributes to use - perhaps thats the nested/partial stuff, must investigate further...
 
 ### How to use any object for the view, not just ORM specific ones:
 You want to use a non-ORM object in the view, but just using any old does not quite work with RABL (at least for now), but if acceptable a few tweaks to your object can make it RABL friendly.
