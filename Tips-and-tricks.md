@@ -11,7 +11,33 @@ object false
 node(:foo) { @foo }
 node(:pop) { @pop }
 ```
-If @foo is a more complex object, I wonder how you can just specific which of its attributes to use - perhaps thats the nested/partial stuff, must investigate further...
+
+If @foo is a more complex object, you can just specify which of its attributes to use by using a child() call instead, like this:
+
+model:
+```ruby
+class Car
+  attr_accessor :car_make, :car_name
+end
+```
+
+controller:
+```ruby
+@cars = Car.all
+@status = "ok"
+```
+
+view:
+```ruby
+object false
+child(@cars) { attributes :car_name, :car_make }
+node(:status) { @status }
+```
+
+output (assuming json roots are turned off):
+```json
+{ status:"ok", [{ car_make:"Toyota", car_name:"Prius"},...]}
+```
 
 ### How to use any object for the view, not just ORM specific ones:
 You want to use a non-ORM object in the view, but just using any old does not quite work with RABL (at least for now), but if acceptable a few tweaks to your object can make it RABL friendly.
