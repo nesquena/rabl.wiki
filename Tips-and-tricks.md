@@ -11,3 +11,24 @@ object false
 node(:foo) { @foo }
 node(:pop) { @pop }
 ```
+
+### How to use any object for the view, not just ORM specific ones:
+You want to use a non-ORM object in the view, but just using any old does not quite work with RABL (at least for now), but if acceptable a few tweaks to your object can make it RABL friendly.
+```ruby
+class Thing < Struct.new(:foo, :pop)
+   def initialize(h)
+     super *h.values_at(*self.class.members.map {|s| s.intern})
+   end
+
+  def valid?; true; end
+end
+```
+Which can then be used like so in the controller:
+```ruby
+@thing2 = Thing.new(:foo => "boo", :pop => 987)
+```
+And as a usual object in the view:
+```ruby
+object @thing2
+attributes :foo, :pop
+```
