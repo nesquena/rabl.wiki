@@ -59,4 +59,4 @@ And as a usual object in the view:
 object @thing2
 attributes :foo, :pop
 ```
-I wonder if just adding the **valid?** method is sufficient to make an object RABL friendly...
+For an object to be RABL-friendly, it needs to have each attribute available as an instance method.  RABL expects `MyObject#respond_to?` to return true for each specified attribute.
