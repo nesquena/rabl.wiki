@@ -23,20 +23,20 @@ Rabl.register!
 
 # Render RABL
 get "/" do
-  render :rabl, :index, :format => "json"
+  @foo = # ...
+  render :rabl, :foo, :format => "json"
 end
 ```
 
-###Step 3. 
-Now just add a template of type .rabl to match your controller action. For instance in this case the name of the template in the view/api/tours/ folder
+###Step 3.
+
+Now just add a template of type .rabl to match the template referenced in your route to be rendered. For instance, in this case the name of the template is `views/foo.rabl`
 
 ```ruby
-index.json.rabl
-```
-And your done! Now that's what I call EASY. 
+foo.json.rabl
 
-Note. index.json.rabl is where you put all of this stuff.
+object @foo
 
-```ruby
-collection @tours
+# Declarations here
 ```
+And your done! Now that's what I call easy. 
