@@ -3,7 +3,7 @@ Setting up RABL on Sinatra is easy. In fact it's as easy as 1..2..3
 ###Step 1. 
 Install the gem 
 
-```ruby
+```bash
 $ gem install sinatra
 ```
 
