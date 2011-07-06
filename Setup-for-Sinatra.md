@@ -39,4 +39,5 @@ object @foo
 
 # Declarations here
 ```
+
 And your done! Now that's what I call easy. 
