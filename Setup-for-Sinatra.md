@@ -4,13 +4,14 @@ Setting up RABL on Sinatra is easy. In fact it's as easy as 1..2..3
 Install the gem 
 
 ```ruby
-gem install sinatra
+$ gem install sinatra
 ```
 
 ###Step 2. 
 
 Set up your sinatra app to support RABL:
 ```ruby
+# app.rb
 require 'rubygems'
 require 'sinatra'
 require 'rabl'
@@ -33,7 +34,7 @@ end
 Now just add a template of type .rabl to match the template referenced in your route to be rendered. For instance, in this case the name of the template is `views/foo.rabl`
 
 ```ruby
-foo.json.rabl
+# views/foo.json.rabl
 
 object @foo
 
