@@ -4,4 +4,5 @@ For now you probably want to read the [README](https://github.com/nesquena/rabl/
 * [[Syntax Support]]
 * [[Set up rabl for Ruby on Rails]]
 * [[Set up rabl for Sinatra|Setup-for-Sinatra]]
+* [[Backbone Integration|Backbone-Integration]]
 * [[Tips and Tricks]]
