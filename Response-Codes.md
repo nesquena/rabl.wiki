@@ -10,7 +10,6 @@ class MyResponder < ActionController::Responder
       controller.response.status = :created
     end
 
-    binding.pry
     default_render
   rescue ActionView::MissingTemplate => e
     api_behavior(e)
