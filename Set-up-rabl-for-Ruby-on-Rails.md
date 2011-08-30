@@ -2,12 +2,14 @@ Setting up rabl on ruby on rails is easy. Infact it's as easy as 1..2..3
 
 ###Step 1. 
 Install the gem 
+
 ```ruby
-    gem 'rabl'
+gem 'rabl'
 ```
 
 ###Step 2. 
 Set up you controller to respond to json. You can do this with respond_to or render, whatever you fancy. 
+
 ```ruby
 class Api::ToursController < ApplicationController
   respond_to :json
