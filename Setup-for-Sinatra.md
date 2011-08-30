@@ -10,9 +10,10 @@ $ gem install sinatra
 ###Step 2. 
 
 Set up your sinatra app to support RABL:
-```ruby
+
+``` ruby
 # app.rb
-require 'rubygems'
+require 'rubygems' 
 require 'sinatra'
 require 'rabl'
 require 'active_support/core_ext'
