@@ -7,3 +7,4 @@ For now you probably want to read the [README](https://github.com/nesquena/rabl/
 * [[Backbone Integration|Backbone-Integration]]
 * [[Tips and Tricks]]
 * [[Response Codes]]
+* [[Using Layouts]]
