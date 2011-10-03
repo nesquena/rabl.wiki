@@ -18,7 +18,7 @@ However, things get tricky if you need to reference the object within your layou
 
 **show.rabl**
 ```
-object *roster
+object @roster
 
 attributes :id, :first, :last, :number, :position
 
