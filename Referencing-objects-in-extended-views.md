@@ -35,7 +35,7 @@ Instead, according to @nesquena, you should use the `node` operation, which will
 
 **show.rabl**
 ```
-object *roster
+object @roster
 
 attributes :id, :first, :last, :number, :position
 
