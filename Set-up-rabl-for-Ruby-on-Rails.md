@@ -8,6 +8,8 @@ Add `rabl` to your `Gemfile`:
 gem 'rabl'
 ```
 
+and run `bundle install`.
+
 ## Step 2 
 
 Set up you controller to respond to json. You can do this with `respond_to` or `render`, whatever you fancy. 
