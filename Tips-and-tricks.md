@@ -1,4 +1,5 @@
-### How to output some random, not directly related items:
+## How to output some random, not directly related items
+
 Say you want to return a few things, for example a proper data item, and also a status code and message. You don't want to create an object just to hold these items for the output view, but instead just use them all directly in the output view.
 To do this, make the objects instance variables, like usual, eg:
 
@@ -45,7 +46,8 @@ output (assuming json roots are turned off):
 { status:"ok", [{ car_make:"Toyota", car_name:"Prius"},...]}
 ```
 
-### How to use any object for the view, not just ORM specific ones:
+## How to use any object for the view, not just ORM specific ones
+
 You want to use a non-ORM object in the view, but just using any old does not quite work with RABL (at least for now), but if acceptable a few tweaks to your object can make it RABL friendly.
 
 ```ruby
