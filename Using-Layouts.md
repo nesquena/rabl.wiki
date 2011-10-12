@@ -15,6 +15,16 @@ When returning JSON data, the rails application will merge controller output wit
 }
 ```
 
+```ruby
+# haml version... app/views/layouts/application.json.haml
+:plain
+  {
+    "status": #{response.status},
+    "error": #{@error.to_json.html_safe},
+    "data": #{yield}
+  }
+```
+
 In this case, the rendered output of your ```.rabl``` will appear under the 'result' field (or wherever the **yield** is placed in the layout file).  The controller can pass metadata and error values via instance variables.
 
 Note the ```html_safe``` - this prevents rails from auto-escaping the JSON output.  The ```raw``` helper can also be used.  This [blog post](http://yehudakatz.com/2010/02/01/safebuffers-and-rails-3-0/) explains the difference.
