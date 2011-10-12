@@ -1,14 +1,14 @@
-Setting up rabl on ruby on rails is easy. Infact it's as easy as 1..2..3
+Setting up rabl on a Ruby on Rails project is fairly easy. Infact it's as easy as 1..2..3:
 
-###Step 1. 
+## Step 1
 
-Add **RABL** to your `Gemfile`:
+Add `rabl` to your `Gemfile`:
 
 ```ruby
 gem 'rabl'
 ```
 
-###Step 2. 
+## Step 2 
 
 Set up you controller to respond to json. You can do this with `respond_to` or `render`, whatever you fancy. 
 
@@ -21,17 +21,14 @@ class Api::ToursController < ApplicationController
 end
 ```
 
-###Step 3. 
+## Step 3
 
-Now just add a template of type `.rabl` to match your controller action. For instance in this case the name of the template in the `view/api/tours` folder.
+Now, just add a template with the `.rabl` extension matching your controller action. For instance, in our example, the template is located at `app/views/api/tours/index.json.rabl`.
 
-```ruby
-index.json.rabl
-```
-And your done! Now that's what I call EASY. 
-
-**Note:** `index.json.rabl` is where you pull all of this stuff.
+`index.json.rabl` is where you pull all of this stuff. For instance:
 
 ```ruby
 collection @tours
 ```
+
+Refer to rabl's doc for more information on usage.
