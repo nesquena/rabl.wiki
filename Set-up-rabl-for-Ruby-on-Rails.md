@@ -12,7 +12,7 @@ and run `bundle install`.
 
 ## Step 2 
 
-Set up you controller to respond to json. You can do this with `respond_to` or `render`, whatever you fancy. 
+Set up your controller to respond to json. You can do this with `respond_to` or `render`, whatever you fancy. 
 
 ```ruby
 class Api::ToursController < ApplicationController
