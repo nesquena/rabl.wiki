@@ -45,29 +45,3 @@ output (assuming json roots are turned off):
 ```json
 { status:"ok", [{ car_make:"Toyota", car_name:"Prius"},...]}
 ```
-
-## How to use any object for the view, not just ORM specific ones
-
-You want to use a non-ORM object in the view, but just using any old does not quite work with RABL (at least for now), but if acceptable a few tweaks to your object can make it RABL friendly.
-
-```ruby
-class Thing < Struct.new(:foo, :pop)
-   def initialize(h)
-     super *h.values_at(*self.class.members.map {|s| s.intern})
-   end
-
-  def valid?; true; end
-end
-```
-Which can then be used like so in the controller:
-
-```ruby
-@thing2 = Thing.new(:foo => "boo", :pop => 987)
-```
-And as a usual object in the view:
-
-```ruby
-object @thing2
-attributes :foo, :pop
-```
-For an object to be RABL-friendly, it needs to have each attribute available as an instance method.  RABL expects `MyObject#respond_to?` to return true for each specified attribute.
