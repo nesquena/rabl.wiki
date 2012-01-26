@@ -6,6 +6,7 @@ When returning JSON data, the rails application will merge controller output wit
 
 ## Creating a JSON response layout using Erb
 
+You can do this two (or even more) different ways:
 
     # app/views/layouts/application.json.erb
     {
@@ -13,6 +14,15 @@ When returning JSON data, the rails application will merge controller output wit
       "error": <%= @error.to_json.html_safe %>,
       "result": <%= yield %>
     }
+
+    # app/views/layouts/application.json.erb
+    <%=
+      raw({
+        metadata: @metadata,
+        error: @error,
+        result: Yajl::Parser.parse(yield)
+      }.to_json)
+    %>
 
 ## Creating a JSON response layout using Haml
 
@@ -37,6 +47,8 @@ I use `Yajl` and `yajl-ruby` binding here, but what we really need — any json 
     end
 
 In this case, the rendered output of your `.rabl` will appear under the `result` field (or wherever the **yield** is placed in the layout file).  The controller can pass metadata and error values via instance variables.
+
+This example may not work with Ruby 1.9 (1.9.2 and 1.9.3 in my case). So, if it raises `No block given (yield)`, try to use Erb layouts (the second one is better one), I haven't realize yet how to solve this problem.
 
 Note that `html_safe` prevents Rails from auto-escaping the JSON output. The `raw` helper can also be used. This [blog post](http://yehudakatz.com/2010/02/01/safebuffers-and-rails-3-0/) explains the difference.
 
