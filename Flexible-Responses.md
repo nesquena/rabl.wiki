@@ -12,7 +12,7 @@ node(:meta) { "..." }
 
 Returns:
 
-```json
+```js
 {
   message: "...",
   data: [{"name" : "foo" }],
