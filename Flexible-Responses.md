@@ -20,4 +20,16 @@ Returns:
 }
 ```
 
+You can also use RABL partials for much more powerful customization:
+
+```ruby
+object false # uses no record
+
+node(:message) { "..." }
+node(:data) do
+  partial("rabl/template", :object => @objects)
+end
+node(:meta) { "..." }
+```
+
 Also take a look at [Using Layouts](https://github.com/nesquena/rabl/wiki/Using-Layouts) in RABL.
