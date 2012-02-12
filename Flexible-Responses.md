@@ -32,4 +32,4 @@ end
 node(:meta) { "..." }
 ```
 
-Also take a look at [Using Layouts](https://github.com/nesquena/rabl/wiki/Using-Layouts) in RABL.
+Also take a look at [[Using Layouts]] in RABL as well as other [[Tips and Tricks]].
