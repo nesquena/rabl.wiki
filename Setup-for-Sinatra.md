@@ -42,4 +42,4 @@ object @foo
 # Declarations here
 ```
 
-And your done! Now that's what I call easy. 
+And you're done! Now that's what I call easy. 
