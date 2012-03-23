@@ -7,7 +7,17 @@ In a nutshell:
 
 > In issue 180, @carhartl 's comment and my comment addresses the issue of changing content types when you attempt to render a RABL partial in the middle of an existing HTML template. Otherwise rendering a RABL file directly render file: 'show.json.rabl' works just fine. (though it should be render 'show', formats: :json or just render 'show')
 
-and (from @databyte):
+## From @carhartl ##
+
+In my case I found out that when using render template using rabl within another (html) layout, like for instance:
+
+<%= render(template: 'users/current_user', formats: [:json], handlers: [:rabl]).html_safe %>
+any following call to render insists on json, so I had to make the format explicit again there:
+
+<%= render(partial: 'foo/bar', formats: [:html]) %> 
+Maybe this is just the way it works in Rails now...
+
+## From @databyte ##
 
 I had a bitch of a time finding all the other renderings in my massive list of partials (client-side heavy, lots of template partials).
 
