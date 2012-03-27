@@ -32,4 +32,6 @@ end
 node(:meta) { "..." }
 ```
 
-Also take a look at [[Using Layouts]] in RABL as well as other [[Tips and Tricks]].
+Note that RABL doesn't work with hash objects. Use OStruct instead as explained [in this post](http://bigtrapeze.com/2012/03/22/using-rabl-to-display-multiple-models/).
+
+Also take a look at [[Using Layouts]] in RABL as well as other [[Tips and Tricks]]. 
