@@ -1,0 +1,49 @@
+The latest version (~> 0.6.8) of Rabl breaks compatibility with `grape-rabl`, luckily there is a workaround using Grape's presenter support.
+
+Here's an example:
+
+`posts_api.rb`
+
+```ruby
+resource :posts do
+    get '/' do
+      @posts = current_user.posts
+      present @posts, :with => RablPresenter, :source => 'api/posts'
+    end
+end
+```
+
+The only attribute you need to pass in is `:source` to tell Rabl::Renderer which template to use.
+
+Your `RablPresenter` could look something like this:
+
+```ruby
+class RablPresenter
+  def self.represent(object, options)
+    render_options = {
+      :format => options[:env]['api.format'],
+      :view_path => Rails.root.join('app/views')
+    }
+    Rabl::Renderer.new(options[:source], object, render_options).render
+  end
+end
+```
+
+You can take this one step further and declare the presenter within your API class:
+
+```ruby
+class PostsAPI < Grape::API
+  represent Post, :with => RablPresenter
+
+  resource :posts do
+    get '/' do
+      @posts = current_user.posts
+      present @posts, :source => 'api/posts'
+    end
+  end
+end
+```
+
+These examples are based around using Grape mounted within a Rails application, you might need to tweak the `:view_path` attribute to suit your stack.
+
+`Rabl::Renderer` was added in version `0.6.9` and is required for this example.
