@@ -82,7 +82,8 @@ end
 
 In this case, the rendered output of your `.rabl` will appear under the `result` field (or wherever the **yield** is placed in the layout file).  The controller can pass metadata and error values via instance variables.
 
-This example may not work with Ruby 1.9 (1.9.2 and 1.9.3 in my case). So, if it raises `No block given (yield)`, try to use Erb layouts (the second one is better one), I haven't realize yet how to solve this problem.
+This example may not work with Ruby 1.9 (1.9.2 and 1.9.3 in my case). So, if it raises `No block given (yield)`, try to use Erb (the second one is the better one) or JsonBuilder layouts.  
+I haven't realize yet how to solve this problem.
 
 > Note that `html_safe` prevents Rails from auto-escaping the JSON output. The `raw` helper can also be used. This [blog post](http://yehudakatz.com/2010/02/01/safebuffers-and-rails-3-0/) explains the difference.
 
