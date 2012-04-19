@@ -1,14 +1,14 @@
 If you're trying to DRY up your views, you may be extending views within other views.  For example, you may have an `index.rabl` view that just references a `show.rabl` view.
 
-**index.rabl**
-```
+```ruby
+# index.rabl
 object @rosters
 
 extends "rosters/show"
 ```
 
-**show.rabl**
-```
+```ruby
+# show.rabl
 object @roster
 
 attributes :id, :first, :last, :number, :position
@@ -16,8 +16,8 @@ attributes :id, :first, :last, :number, :position
 
 However, things get tricky if you need to reference the object within your layout, to provide conditional displays of data.  For example, if you have a view like this:
 
-**show.rabl**
-```
+```ruby
+# show.rabl
 object @roster
 
 attributes :id, :first, :last, :number, :position
@@ -33,8 +33,8 @@ This is because, unlike you may expect, the @roster object is not getting set wh
 
 Instead, according to @nesquena, you should use the `node` operation, which will allow you to execute a block that references the object.  This code works:
 
-**show.rabl**
-```
+```ruby
+# show.rabl
 object @roster
 
 attributes :id, :first, :last, :number, :position
