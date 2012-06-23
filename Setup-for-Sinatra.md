@@ -26,7 +26,8 @@ Rabl.register!
 # Render RABL
 get "/" do
   @foo = # ...
-  render :rabl, :foo, :format => "json"
+  rabl :foo, :format => "json"
+  # or render :rabl, :foo, :format => "json"
 end
 ```
 
