@@ -45,3 +45,21 @@ output (assuming json roots are turned off):
 ```json
 { status:"ok", [{ car_make:"Toyota", car_name:"Prius"},...]}
 ```
+
+## When to use Child and Node
+
+Child and Node traverses the objects differently. Child doesn't use a block to pass in the current object as it navigates through the object and alters the idea of 'self' whereas Node passes in the current object and does not change 'self'.
+
+```ruby
+object @foo         # root_object is @foo
+
+child :target do    # root_object is now @foo.target
+  attribute :bar    # comes from @foo.target.bar
+end
+
+node :hello do |hi| # root_object is still @foo
+  hi.bar            # comes from @foo.bar
+end
+```
+
+* pulled from [Issue #273](https://github.com/nesquena/rabl/issues/273#issuecomment-6580713)
