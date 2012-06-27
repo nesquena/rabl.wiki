@@ -63,3 +63,4 @@ end
 ```
 
 * pulled from [Issue #273](https://github.com/nesquena/rabl/issues/273#issuecomment-6580713)
+* [extended example with output](https://github.com/nesquena/rabl/issues/275#issuecomment-6608371)
