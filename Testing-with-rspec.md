@@ -16,11 +16,12 @@ describe ApplicationsController do
   context "JSON" do
 
     describe "creating a new model" do
-
       context "when not authorized" do
         it "should not allow creation of an application" do
           json = { :format => 'json', :model => { :name => "foo", :description => "bar" } }
+
           post :create, json
+
           Application.count.should == 0
           response.status.should eq(403)
           JSON.parse(response.body)["status"] == "error"
@@ -28,6 +29,7 @@ describe ApplicationsController do
         end 
       end 
     end
+
   end
 end
 ```
