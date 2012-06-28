@@ -1,7 +1,7 @@
 Check out these resources:
 
  * http://stackoverflow.com/questions/9576756/using-rspec-how-do-i-test-the-json-format-of-my-controller-in-rails-3-0-11
- * https://github.com/nesquena/rabl/issues/130#issuecomment-4179285
+ * https://github.com/nesquena/rabl/issues/130#issuecomment-5927085
 
 In a nutshell be sure to use **render_views** to get tests passing:
 
@@ -31,5 +31,3 @@ describe ApplicationsController do
   end
 end
 ```
-
-
