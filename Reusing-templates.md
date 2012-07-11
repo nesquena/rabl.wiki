@@ -24,5 +24,32 @@ child :categories do
 end
 ```
 
-Check out: https://github.com/nesquena/rabl/issues/17
+## When to use Partials and Extends together
 
+Partials allow you to reuse templates *for* multiple objects and extends allow you to reuse templates *from* multiple templates.
+
+```ruby
+# users/show.rabl
+object @presentation
+
+node :blogger do
+  partial "writers/info", object: presentation.blogger
+end
+node :author do
+  partial "writers/info", object: presentation.author
+end
+
+# writers/_info.rabl
+object @writer  # ignored when used as a partial so I usually don't specify it
+attributes :name, :first_published_date, :birth_date, :death_date
+child :publications do
+  extends "publications/public"
+end
+
+# publications/public.rabl
+attributes :title, :publication_date, :publisher
+
+# publications/show.rabl
+object @publication
+extends "publications/public"
+```
