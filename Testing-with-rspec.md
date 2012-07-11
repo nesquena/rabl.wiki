@@ -33,3 +33,5 @@ describe ApplicationsController do
   end
 end
 ```
+
+This advice might only pertain to Rails. In Sinatra or Padrino, my understanding is that this wouldn't be necessary.
