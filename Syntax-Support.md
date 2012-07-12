@@ -1,5 +1,14 @@
 ## Vim
 
-Manually add this in your vim configuration file:
+To make Vim treat `.rabl` files as `.rb` files, add this in your vim configuration file:
 
-    au BufRead,BufNewFile *.rabl setf ruby
+```vim
+au BufRead,BufNewFile *.rabl setf ruby
+```
+
+Additionally, if you want Vim to highlight RABL DSL methods, create a `~/.vim/after/plugin/rabl.vim` file with this content:
+
+```vim
+au BufRead,BufNewFile *.rabl syn keyword rubyRabl node attribute object child collection attributes glue extends
+au BufRead,BufNewFile *.rabl hi def link rubyRabl Function
+```
