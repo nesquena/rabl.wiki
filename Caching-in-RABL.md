@@ -57,4 +57,21 @@ cache  # key = rabl/user/[cache_key]/...
 attributes :name, :email
 ```
 
+If you need to reference the root object from an extended view, you can use `root_object` from your templates:
+
+```ruby
+# app/views/users/show.rabl
+object @task
+extends 'users/base'
+```
+
+```ruby
+# app/views/users/base.rabl
+cache ["base", root_object]
+
+attributes :name, :email
+```
+
+
 Caching can significantly speed up the rendering of RABL templates in production and is strongly recommended when possible.
+
