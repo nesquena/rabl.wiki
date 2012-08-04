@@ -16,7 +16,7 @@ The `cache` keyword accepts the same parameters as fragment caching for Rails.
 
 ```ruby
 cache @user            # calls @user.cache_key
-cache ['keel', @user]  # calls @user.cache_key and prefixes with kewl/
+cache ['kewl', @user]  # calls @user.cache_key and prefixes with kewl/
 cache 'lists'          # explicit key of 'lists'
 cache 'lists', expires_in: 1.hour
 ```
