@@ -28,6 +28,7 @@ get "/" do
   @foo = # ...
   rabl :foo, :format => "json"
   # or render :rabl, :foo, :format => "json"
+  # or Rabl::Renderer.json(@foo, 'path/foo/index', view_path: 'app/views')
 end
 ```
 
