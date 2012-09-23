@@ -8,7 +8,9 @@ Partial is used to access the representation of another object for use in `node`
 object @post
 
 node :categories do |post|
-  post.categories.map { |category| partial("categories/show", :object => category) }
+  post.categories.map { |category| 
+    partial("categories/show", :object => category) 
+  }
 end
 ```
 
