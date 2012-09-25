@@ -21,3 +21,4 @@ You probably want to check the [README](https://github.com/nesquena/rabl/blob/ma
 * [[Referencing Objects In Extended Views]]
 * [[Template Registration]]
 * [[Reusing Templates]]
+* [[Rendering Hash Objects in RABL]]
