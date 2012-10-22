@@ -1,3 +1,5 @@
+## Rails
+
 https://github.com/nesquena/rabl/issues/88
 
 ```ruby
