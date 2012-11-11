@@ -5,4 +5,4 @@
 * [Miso api](http://gomiso.com/developers)
 * [Quips api](http://quipsapp.com)
 
-If you use RABL, please add your company here!
+If you use RABL, please add your company or name here!
