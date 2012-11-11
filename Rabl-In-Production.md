@@ -19,7 +19,7 @@ When using in RABL in production, be sure to enable the following settings:
 # config/initializers/rabl_init.rb
 Rabl.configure do |config|
   config.cache_all_output = true
-  config.cache_sources = Rails.env != 'development' # Defaults to false
+  config.cache_sources = Padrino.env.to_s != 'development' # Defaults to false
   config.view_paths = [Padrino.root.join("app/views")]
 end
 ```
