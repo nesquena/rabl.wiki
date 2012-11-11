@@ -10,8 +10,8 @@ You probably want to check the [README](https://github.com/nesquena/rabl/blob/ma
 
 ## Features
 
-* [[Configuring Formats]]
 * [[RABL in Production]]
+* [[Configuring Formats]]
 * [[Caching in RABL]]
 * [[Syntax Support]]
 * [[Response Codes]]
