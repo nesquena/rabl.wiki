@@ -3,7 +3,7 @@ You probably want to check the [README](https://github.com/nesquena/rabl/blob/ma
 ## Integration
 
  * [[Setup with Rails|Set up rabl for Ruby on Rails]]
- * [[Setup with Sinatra|Set up rabl for Sinatra|Setup-for-Sinatra]]
+ * [[Setup with Sinatra|Setup-for-Sinatra]]
  * [[Setup with Rails Engines|Setup rabl with Rails Engines]]
  * [[Backbone Integration|Backbone-Integration]]
  * [[Using Rabl with Grape]]
