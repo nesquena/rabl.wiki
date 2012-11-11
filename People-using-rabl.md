@@ -1,3 +1,5 @@
+Incomplete list of known companies and people using RABL for APIs:
+
 | Name    | Summary                           |
 | ------- | -------------------------------   |
 | [Spree api](https://github.com/spree/spree/tree/master/api) |  Usage for entire spree API  |
