@@ -32,7 +32,7 @@ Setting the `view_paths` at this level make the view lookups faster then forcing
 
 ## Caching
 
-You should also setup proper cache keys on all your templates. Read the [Caching Guide](https://github.com/nesquena/rabl/wiki/Caching-in-RABL) for more details!
+You should also setup proper cache keys on all your templates. Read the [Caching Guide](https://github.com/nesquena/rabl/wiki/Caching-in-RABL) for more details.
 
 ## Performance Issues
 
