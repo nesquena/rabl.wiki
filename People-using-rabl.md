@@ -1,5 +1,3 @@
-## Companies and People using RABL
-
 | Name    | Summary                           |
 | ------- | -------------------------------   |
 | [Spree api](https://github.com/spree/spree/tree/master/api) |  Usage for entire spree API  |
