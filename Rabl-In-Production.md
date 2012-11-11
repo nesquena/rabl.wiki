@@ -41,3 +41,11 @@ If you experience performance issues with RABL, please be careful to isolate unr
 In addition, slowness can occur due to overly complex templates or excessive use of `extends` or `partial` so try to be judicious with this. Another common culprit is excessive helper invocations calling helpers for a large number of records. More generally, if you are rendering > 100 records (or worse > 1000) in a single RABL template, you can start to see significant slowdowns. Consider using pagination and/or other strategies to avoid rendering huge sets of items into JSON within your API. This is beneficial even from a design perspective and not just for performance.
 
 If none of this helps and the slowness is becoming a major problem, please [raise an issue](https://github.com/nesquena/rabl/issues), we can help!
+
+## NewRelic
+
+If you use NewRelic to monitor the performance of your application (and you probably should!), then you are granted a great visibility into the slow parts of your controller actions. Sometimes though, the information presented can [be a bit confusing](https://github.com/nesquena/rabl/issues/49). In particular, when templates are slow, often NewRelic simply doesn't explain why. 
+
+First, if RABL (or any templates) are slow only in arbitrary cases, be sure to be on the lookout for GC sweeping. Make sure to [enable GC monitoring](https://newrelic.com/docs/ruby/ruby-gc-instrumentation) on your ruby applications. Also, be sure to [tweak your GC settings](https://github.com/nesquena/rabl/issues/49#issuecomment-9856770) to have the ruby processes startup with more allocated memory. Often the slowness is simply because by default the GC is very aggressive and yet far too conservative with initial GC allocation. 
+
+If none of this helps and the slowness is becoming a major problem, as mentioned above please [raise an issue](https://github.com/nesquena/rabl/issues), we can help!
