@@ -4,6 +4,7 @@ You probably want to check the [README](https://github.com/nesquena/rabl/blob/ma
 
  * [[Set up rabl for Ruby on Rails]]
  * [[Set up rabl for Sinatra|Setup-for-Sinatra]]
+ * [[Setup rabl with Rails Engines]]
  * [[Backbone Integration|Backbone-Integration]]
  * [[Using Rabl with Grape]]
  * [[Testing with Rspec]]
