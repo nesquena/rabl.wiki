@@ -11,6 +11,7 @@ You probably want to check the [README](https://github.com/nesquena/rabl/blob/ma
 ## Features
 
 * [[Configuring Formats]]
+* [[RABL in Production]]
 * [[Caching in RABL]]
 * [[Syntax Support]]
 * [[Response Codes]]
