@@ -6,5 +6,6 @@ Incomplete list of known companies and people using RABL for APIs:
 | [Foreman api](https://github.com/theforeman/foreman/tree/develop/app/controllers)  | Entire API layer |
 | [Miso api](http://gomiso.com/developers)   |  Entire API for Developers   |
 | [Quips api](http://quipsapp.com) | Entire Internal API  |
+| [Memory Sun api](http://memorysun.com) | Entire API  |
 
 And a lot more, since this list is woefully incomplete. If you use RABL, please add your company or name here!
