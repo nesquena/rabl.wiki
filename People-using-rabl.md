@@ -7,5 +7,7 @@ Incomplete list of known companies and people using RABL for APIs:
 | [Miso api](http://gomiso.com/developers)   |  Entire API for Developers   |
 | [Quips api](http://quipsapp.com) | Entire Internal API  |
 | [Memory Sun api](http://memorysun.com) | Entire API  |
+| [Supermarmite api](http://www.super-marmite.com) | Entire internal API  |
+| [BeMyBoat api](http://bemyboat.com) | Entire internal API  |
 
 And a lot more, since this list is woefully incomplete. If you use RABL, please add your company or name above.
