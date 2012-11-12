@@ -8,4 +8,4 @@ Incomplete list of known companies and people using RABL for APIs:
 | [Quips api](http://quipsapp.com) | Entire Internal API  |
 | [Memory Sun api](http://memorysun.com) | Entire API  |
 
-And a lot more, since this list is woefully incomplete. If you use RABL, please add your company or name here!
+And a lot more, since this list is woefully incomplete. If you use RABL, please add your company or name above.
