@@ -9,5 +9,6 @@ Incomplete list of known companies and people using RABL for APIs:
 | [Memory Sun api](http://memorysun.com) | Entire API  |
 | [Supermarmite api](http://www.super-marmite.com) | Entire internal API  |
 | [BeMyBoat api](http://bemyboat.com) | Entire internal API  |
+| Cognizant - Social networking platform | Entire API layer  |
 
 And a lot more, since this list is woefully incomplete. If you use RABL, please add your company or name above.
