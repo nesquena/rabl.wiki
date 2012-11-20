@@ -47,3 +47,30 @@ end
 These examples are based around using Grape mounted within a Rails application, you might need to tweak the `:view_path` attribute to suit your stack.
 
 `Rabl::Renderer` was added in version `0.6.9` and is required for this example.
+
+
+## Rails Path Helpers
+
+In order to have path helpers available in grape methods and rabl views, add the following code to an initializer (`config/initializers/rabl_grape.rb`):
+
+```ruby
+module Grape
+  class Endpoint
+    include Rails.application.routes.url_helpers
+    default_url_options[:host] = ::Rails.application.routes.default_url_options[:host]
+  end
+end
+
+module Rabl
+  class Engine
+    include Rails.application.routes.url_helpers
+    default_url_options[:host] = ::Rails.application.routes.default_url_options[:host]
+  end
+end
+```
+
+and under `config/environments/development.rb` and all other environment files, add
+
+```ruby
+routes.default_url_options = { host: "local.dev.com" }
+```
