@@ -72,5 +72,5 @@ end
 and under `config/environments/development.rb` and all other environment files, add
 
 ```ruby
-routes.default_url_options = { host: "local.dev.com" }
+routes.default_url_options = { host: "local.dev.com", port: 3000 }
 ```
