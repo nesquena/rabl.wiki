@@ -2,7 +2,7 @@ When creating APIs, you should strive manage complexity by using plain old ruby 
 
 ## Quick Start
 
-From David's [excellent post](http://davidsommers.com/2012/07/27/testing-in-isolation-example-with-rabl.html), we can see how to simplify complex RABL templates. Take this view as an example:
+From David's [excellent post on presenters](http://davidsommers.com/2012/07/27/testing-in-isolation-example-with-rabl.html), we can see how to simplify complex RABL templates. Take this view as an example:
 
 ```ruby
 # post_controller.rb
