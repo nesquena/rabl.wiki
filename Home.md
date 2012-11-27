@@ -2,6 +2,7 @@ You probably want to check the [README](https://github.com/nesquena/rabl/blob/ma
 
 * [[People using RABL]]
 * [[Managing Complexity with Presenters]]
+* [[RABL in Production]]
 
 ## Integration
 
@@ -14,7 +15,6 @@ You probably want to check the [README](https://github.com/nesquena/rabl/blob/ma
 
 ## Features
 
-* [[RABL in Production]]
 * [[Configuring Formats]]
 * [[Caching in RABL]]
 * [[Syntax Support]]
