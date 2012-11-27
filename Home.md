@@ -1,6 +1,7 @@
 You probably want to check the [README](https://github.com/nesquena/rabl/blob/master/README.md) first. Then come here for additional details.
 
 * [[People using RABL]]
+* [[Managing Complexity with Presenters]]
 
 ## Integration
 
