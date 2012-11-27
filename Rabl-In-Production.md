@@ -6,7 +6,7 @@ RABL supports lots of JSON engines. The engine you pick matters a great deal in 
 
 ```ruby
 # Gemfile
-gem 'yajl-ruby', :require => "yajl"
+gem 'oj'
 ```
 
 This can make a big performance improvement for serializing of large templates to JSON.
