@@ -3,6 +3,8 @@ You probably want to check the [README](https://github.com/nesquena/rabl/blob/ma
 * [[People using RABL]]
 * [[Managing Complexity with Presenters]]
 * [[RABL in Production]]
+* [[Flexible Responses|Flexible-Responses]]
+* [[Tips and Tricks]]
 
 ## Integration
 
@@ -20,8 +22,6 @@ You probably want to check the [README](https://github.com/nesquena/rabl/blob/ma
 * [[Syntax Support]]
 * [[Response Codes]]
 * [[Running the Test Suite|Running-Tests]]
-* [[Flexible Responses|Flexible-Responses]]
-* [[Tips and Tricks]]
 * [[Using Layouts]]
 * [[Referencing Objects In Extended Views]]
 * [[Template Registration]]
