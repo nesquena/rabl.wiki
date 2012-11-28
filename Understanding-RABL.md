@@ -4,7 +4,7 @@ I am hearing too often misunderstandings of how RABL works for testing, so here'
 
 More examples of [testing in isolation](http://davidsommers.com/2012/07/27/testing-in-isolation-example-with-rabl.html) and using `Rabl.render` to render templates [outside a controller context](https://github.com/nesquena/rabl#rendering-templates-directly).
 
-Also helpful to checkout our guide on [Managing Complexity with Presenters](https://github.com/nesquena/rabl/wiki/Managing-complexity-with-presenters). RABL does not have to be at odds with using presenters. Exactly the opposite, they are best used together in conjunction. RABL to generate the view structure for JSON, XML, Plist, MsgPack, et al and then the complex logic and state managed where they belong in the presenters and models. 
+Also helpful to checkout our guide on [managing complexity with presenters](https://github.com/nesquena/rabl/wiki/Managing-complexity-with-presenters). RABL does not have to be at odds with using presenters. Exactly the opposite, they are best used together in conjunction. RABL to generate the view structure for JSON, XML, Plist, MsgPack, et al and then the complex logic and state managed where they belong in the presenters and models. 
 
 The bottom line is that JSON and XML are data exchange formats but they do fundamentally **represent a view of your data** not unlike an HTML view or any other format. View templates should not contain object and model logic or complex conditionals. Views are intended to be simple representations of your objects and this is where RABL fits into the picture. RABL works with Sinatra, Rails, Padrino and even **outside the context of a web application** with [standalone rendering](https://github.com/nesquena/rabl#rendering-templates-directly).
 
