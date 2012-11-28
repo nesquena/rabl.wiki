@@ -24,9 +24,11 @@ See above. Simply not at all true. Simply use `Rabl.render` to render templates 
 
 **Object serialization doesn't belong in templates**
 
-JSON and XML are data exchange formats and they do fundamentally **represent a view of your data** not unlike an HTML view or any other view format. As with all views, templates should not contain intricate object and model logic or complex conditionals. Views are intended to be simple representations of your objects and this is where RABL fits well into the picture. If you are worried about RABL views getting complex, you should apply best practices and extract RABL partials to reduce code duplication as with any view and [use presenters](https://github.com/nesquena/rabl/wiki/Managing-complexity-with-presenters) to organize the code correctly.
+JSON and XML are data exchange formats and they do fundamentally **represent a view of your data** not unlike an HTML view or any other view format. JSON rendering in an API **is a view** of your data, there's no way around that. Moreso, even in other contexts outside of a controller the template is rendering an object into a representation. A ruby-based DSL such as RABL is a great way to create these representations. In addition, with RABL you can render into JSON, XML, Plist, MsgPack, et al using the same consistent templating language.
 
-JSON rendering in an API **is a view** of your data, there's no way around that. Moreso, even in other contexts outside of a controller the template is rendering an object into a representation. A ruby-based DSL such as RABL is a great way to create these representations. In addition, with RABL you can render into JSON, XML, Plist, MsgPack, et al using the same consistent templating language.
+**RABL templates can become complicated**
+
+As with all views, templates should not contain intricate object and model logic or complex conditionals. Views are intended to be simple representations of your objects and this is where RABL fits well into the picture. If you are worried about RABL views getting complex, you should apply best practices and extract RABL partials to reduce code duplication as with any view and [use presenters](https://github.com/nesquena/rabl/wiki/Managing-complexity-with-presenters) to organize the code correctly.
 
 ## Testing Examples
 
