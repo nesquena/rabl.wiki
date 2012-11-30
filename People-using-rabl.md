@@ -12,5 +12,6 @@ Incomplete list of known companies and people using RABL for APIs:
 | [Cognizant](http://www.cognizant.com/global-technology-office/advanced-web) - Social networking platform | Entire API layer  |
 | [AlphaGov UK](https://github.com/alphagov/govuk_content_api) | Entire Content API |
 | [SuperPAC App](http://www.superpacapp.org/) | Entire API |
+| [Surveyor Gem](https://github.com/NUBIC/surveyor) | Survey API |
 
 And a lot more, since this list is woefully incomplete. If you use RABL, please add your company or name above.
