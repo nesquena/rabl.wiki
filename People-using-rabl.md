@@ -11,5 +11,6 @@ Incomplete list of known companies and people using RABL for APIs:
 | [BeMyBoat api](http://bemyboat.com) | Entire internal API  |
 | [Cognizant](http://www.cognizant.com/global-technology-office/advanced-web) - Social networking platform | Entire API layer  |
 | [AlphaGov UK](https://github.com/alphagov/govuk_content_api) | Entire Content API |
+| [SuperPAC App](https://github.com/superpacapp/theapp) | Entire API |
 
 And a lot more, since this list is woefully incomplete. If you use RABL, please add your company or name above.
