@@ -13,5 +13,6 @@ Incomplete list of known companies and people using RABL for APIs:
 | [AlphaGov UK](https://github.com/alphagov/govuk_content_api) | Entire Content API |
 | [SuperPAC App](http://www.superpacapp.org/) | Entire API |
 | [Surveyor Gem](https://github.com/NUBIC/surveyor) | Survey API |
+| [Bestmix](https://github.com/yatsu/bestmix) | Server API Layer |
 
 And a lot more, since this list is woefully incomplete. If you use RABL, please add your company or name above.
