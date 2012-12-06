@@ -15,5 +15,6 @@ Incomplete list of known companies and people using RABL for APIs:
 | [Surveyor Gem](https://github.com/NUBIC/surveyor) | Survey API |
 | [Bestmix](https://github.com/yatsu/bestmix) | Server API Layer |
 | [LastStar](http://laststar.eu) | API for latest project |
+| [24PullRequests](https://github.com/andrew/24pullrequests) | API for project |
 
 And a lot more, since this list is woefully incomplete. If you use RABL, please add your company or name above.
