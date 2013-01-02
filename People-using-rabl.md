@@ -18,5 +18,6 @@ Incomplete list of known companies and people using RABL for APIs:
 | [24PullRequests](https://github.com/andrew/24pullrequests) | API for project |
 | [Crashlog.io](https://github.com/crashlog/crashlog) | Payload JSON |
 | [BigMarker.com](https://bigmarker.com) | Entire API |
+| [shopqi](https://github.com/saberma/shopqi) | Entire API |
 
 And a lot more, since this list is woefully incomplete. If you use RABL, please add your company or name above.
