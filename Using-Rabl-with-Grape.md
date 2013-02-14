@@ -4,7 +4,7 @@
 
 ## Older versions
 
-The latest version (~> 0.6.8) of Rabl breaks compatibility with `grape-rabl`, luckily there is a workaround using Grape's presenter support.
+Version (~> 0.6.8) of Rabl breaks compatibility with older versions of `grape-rabl`, luckily there is a workaround using Grape's presenter support. You can also upgrade to latest rabl and grape-rabl versions (see above).
 
 Here's an example:
 
