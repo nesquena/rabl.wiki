@@ -1,3 +1,9 @@
+## Recent versions
+
+[grape-rabl](https://github.com/LTe/grape-rabl) is the best way to integrate RABL into your Grape APIs. Simply follow the basic instructions for setup on that [gem's README](https://github.com/LTe/grape-rabl).
+
+## Older versions
+
 The latest version (~> 0.6.8) of Rabl breaks compatibility with `grape-rabl`, luckily there is a workaround using Grape's presenter support.
 
 Here's an example:
