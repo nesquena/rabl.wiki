@@ -49,3 +49,7 @@ If you use NewRelic to monitor the performance of your application (and you prob
 First, if RABL (or any templates) are slow only in arbitrary cases, be sure to be on the lookout for GC sweeping. Make sure to [enable GC monitoring](https://newrelic.com/docs/ruby/ruby-gc-instrumentation) on your ruby applications. Also, be sure to [tweak your GC settings](https://github.com/nesquena/rabl/issues/49#issuecomment-9856770) to have the ruby processes startup with more allocated memory. Often the slowness is simply because by default the GC is very aggressive and yet far too conservative with initial GC allocation. 
 
 If none of this helps and the slowness is becoming a major problem, as mentioned above please [raise an issue](https://github.com/nesquena/rabl/issues), we can help!
+
+## RABL Performance Resources
+
+ * http://panupan.com/2013/02/06/rabl-performance-tips/
