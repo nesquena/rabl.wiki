@@ -2,6 +2,12 @@
 
 [grape-rabl](https://github.com/LTe/grape-rabl) is the best way to integrate RABL into your Grape APIs. Simply follow the basic instructions for setup on that [gem's README](https://github.com/LTe/grape-rabl).
 
+For extends and partial, be sure to configure your grape templates path as a default view path:
+
+Rabl.configure do |c|
+  c.view_paths = [Rails.root.join("app/api/templates"), Rails.root.join("app/views")]
+end
+
 ## Older versions
 
 Version (~> 0.6.8) of Rabl breaks compatibility with older versions of `grape-rabl`, luckily there is a workaround using Grape's presenter support. You can also upgrade to latest rabl and grape-rabl versions (see above).
