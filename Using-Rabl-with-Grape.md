@@ -4,9 +4,11 @@
 
 For extends and partial, be sure to configure your grape templates path as a default view path:
 
+```ruby
 Rabl.configure do |c|
   c.view_paths = [Rails.root.join("app/api/templates"), Rails.root.join("app/views")]
 end
+```
 
 ## Older versions
 
