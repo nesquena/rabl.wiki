@@ -16,11 +16,12 @@ end
 Then just use grape-rabl as shown in their readme:
 
 ```ruby
-require 'grape/rabl'
+# Setup in config.ru or in application.rb
 use Rack::Config do |env|
   env['api.tilt.root'] = '/path/to/view/root/directory'
 end
 
+require 'grape/rabl'
 class API < Grape::API
   format :json
   formatter :json, Grape::Formatter::Rabl
