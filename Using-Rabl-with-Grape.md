@@ -13,6 +13,24 @@ Rabl.configure do |c|
 end
 ```
 
+Then just use grape-rabl as shown in their readme:
+
+```ruby
+require 'grape/rabl'
+use Rack::Config do |env|
+  env['api.tilt.root'] = '/path/to/view/root/directory'
+end
+
+class API < Grape::API
+  format :json
+  formatter :json, Grape::Formatter::Rabl
+
+  get "/user/:id", :rabl => "user.rabl" do
+    @user = User.find(params[:id])
+  end
+end
+```
+
 ## Older versions
 
 Version (~> 0.6.8) of Rabl breaks compatibility with older versions of `grape-rabl`, luckily there is a workaround using Grape's presenter support. You can also upgrade to latest rabl and grape-rabl versions (see above).
