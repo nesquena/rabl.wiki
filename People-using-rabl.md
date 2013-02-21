@@ -2,6 +2,7 @@ Incomplete list of known companies and people using RABL for APIs:
 
 | Name    | Summary                           |
 | ------- | -------------------------------   |
+| [Teambox](http://teambox.com) | Entire APIv2 |
 | [Spree api](https://github.com/spree/spree/tree/master/api) |  Usage for entire spree API  |
 | [Foreman api](https://github.com/theforeman/foreman/tree/develop/app/controllers)  | Entire API layer |
 | [Miso api](http://gomiso.com/developers)   |  Entire API for Developers   |
