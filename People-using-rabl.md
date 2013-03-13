@@ -21,5 +21,6 @@ Incomplete list of known companies and people using RABL for APIs:
 | [BigMarker.com](https://bigmarker.com) | Entire API |
 | [shopqi](https://github.com/saberma/shopqi) | Entire API |
 | [Consignd](http://consignd.com) | Entire API |
+| [BackboneRails](http://www.backbonerails.com/) | Featured in Screencasts |
 
 And a lot more, since this list is woefully incomplete. If you use RABL, please add your company or name above.
