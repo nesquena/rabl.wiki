@@ -24,8 +24,8 @@ describe ApplicationsController do
 
           Application.count.should == 0
           response.status.should eq(403)
-          JSON.parse(response.body)["status"] == "error"
-          JSON.parse(response.body)["message"] =~ /authorized/
+          JSON.parse(response.body)["status"].should == "error"
+          JSON.parse(response.body)["message"].should =~ /authorized/
         end 
       end 
     end
