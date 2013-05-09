@@ -14,6 +14,7 @@ You probably want to check the [README](https://github.com/nesquena/rabl/blob/ma
  * [[Setup with Rails Engines|Setup rabl with Rails Engines]]
  * [[Backbone Integration|Backbone-Integration]]
  * [[Using Rabl with Grape]]
+ * [[Paginating with Kaminari]]
  * [[Testing with Rspec]]
 
 ## Features
