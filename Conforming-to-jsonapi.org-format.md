@@ -22,7 +22,7 @@ end
 ```json
 {
   "posts": [{
-    // an individual post document
+    
   }]
 }
 ```
