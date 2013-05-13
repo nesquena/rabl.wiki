@@ -1,0 +1,42 @@
+# Conforming to JSON API format
+
+There is a new attempt to standardize the JSON format of APIs in order to establish predictability and consistency at [jsonapi.org](http://jsonapi.org/reading/). This is a guide to adhering to the jsonapi.org conventions using RABL templating.
+
+For the time being, this guide assumes "ID-Based JSON API" rather than Link based but either approach should be pretty straightforward.
+
+## Setup
+
+In order to conform to the specification, we may want to disable the child root and enable the 'json' root as defaults for RABL:
+
+```ruby
+Rabl.configure do |config|
+  config.include_json_root = true
+  config.include_child_root = false
+end
+```
+
+## Singular Resources
+
+> Singular resources are represented as JSON objects. However, they are still wrapped inside an array:
+
+```json
+{
+  "posts": [{
+    // an individual post document
+  }]
+}
+```
+
+> This simplifies processing, as you can know that a resource key will always be a list.
+
+In RABL, this is easy to achieve:
+
+```ruby
+# app/views/posts/show.rabl
+collection [@post] => :posts
+attributes :id, :title
+```
+
+Will return the expected format for singular resources, still returned as a list according to the guide in order to "simplify processing, as you can know that a resource key will always be a list".
+
+## Resource Collections
