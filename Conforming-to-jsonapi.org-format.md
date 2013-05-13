@@ -86,6 +86,10 @@ This will return the expected format for resource collections.
 }
 ```
 
+> In the above example, a GET request to /people/17 returns a document containing the specified author.
+
+> In the above example, a GET request to /comments?ids=5,12,17,20 returns a document containing the four specified comments.
+
 In RABL, assuming the model relationships are setup, this can be done with the following:
 
 ```ruby
