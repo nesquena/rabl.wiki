@@ -22,6 +22,7 @@ end
 ```json
 {
   "posts": [{
+    "id" : 56,
     "title" : "Foo"
   }]
 }
@@ -37,6 +38,33 @@ collection [@post] => :posts
 attributes :id, :title
 ```
 
-Will return the expected format for singular resources, still returned as a list according to the guide in order to "simplify processing, as you can know that a resource key will always be a list".
+This will return the expected format for singular resources, still returned as a list according to the guide in order to "simplify processing, as you can know that a resource key will always be a list".
 
 ## Resource Collections
+
+> If the length of an array at a resource key is greater than one, the value represents a list of documents.
+
+```json
+{
+  "posts": [{
+    "id" : 56,
+    "title" : "Foo"
+  }, {
+    "id" : 57,
+    "title" : "Bar"
+  }]
+}
+```
+
+In RABL, this is easy to achieve:
+
+```ruby
+# app/views/posts/show.rabl
+collection @posts => :posts
+attributes :id, :title
+```
+
+This will return the expected format for resource collections.
+
+> Each document in the list MUST contain an id key.
+
