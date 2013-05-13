@@ -56,6 +56,9 @@ This will return the expected format for singular resources, still returned as a
 }
 ```
 
+> Each document in the list MUST contain an id key.
+
+
 In RABL, this is easy to achieve:
 
 ```ruby
@@ -65,6 +68,3 @@ attributes :id, :title
 ```
 
 This will return the expected format for resource collections.
-
-> Each document in the list MUST contain an id key.
-
