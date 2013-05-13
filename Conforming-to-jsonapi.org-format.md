@@ -62,9 +62,38 @@ This will return the expected format for singular resources, still returned as a
 In RABL, this is easy to achieve:
 
 ```ruby
-# app/views/posts/show.rabl
+# app/views/posts/index.rabl
 collection @posts => :posts
 attributes :id, :title
 ```
 
 This will return the expected format for resource collections.
+
+## Relationships
+
+> The value of the "links" key is a JSON object that represents related documents.
+
+```json
+{
+  "posts": [{
+    "id": "1",
+    "title": "Rails is Omakase",
+    "links": {
+      "author": "9",
+      "comments": [ "5", "12", "17", "20" ]
+    }
+  }]
+}
+```
+
+In RABL, assuming the model relationships are setup, this can be done with the following:
+
+```ruby
+# app/views/posts/show.rabl
+collection [@post] => :posts
+attributes :id, :title
+child @post => :links do
+  node(:author)   { @post.author_id }
+  node(:comments) { @post.comments_ids }
+end
+```
