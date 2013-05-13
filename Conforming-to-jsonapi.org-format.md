@@ -86,7 +86,9 @@ This will return the expected format for resource collections.
 }
 ```
 
-> In the above example, a GET request to /people/17 returns a document containing the specified author.
+> In the above example, a GET request to /posts/1/comments returns a document containing the four specified comments.
+
+> In the above example, a GET request to /people/9 returns a document containing the specified author.
 
 > In the above example, a GET request to /comments?ids=5,12,17,20 returns a document containing the four specified comments.
 
@@ -101,3 +103,5 @@ child @post => :links do
   node(:comments) { @post.comments_ids }
 end
 ```
+
+It is the responsibility of your controller or route actions to support the ability to GET various resources based on the associated ids.
