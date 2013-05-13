@@ -22,7 +22,7 @@ end
 ```json
 {
   "posts": [{
-    
+    "title" : "Foo"
   }]
 }
 ```
