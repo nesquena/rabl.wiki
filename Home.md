@@ -16,7 +16,7 @@ You probably want to check the [README](https://github.com/nesquena/rabl/blob/ma
  * [[Using Rabl with Grape]]
  * [[Paginating with Kaminari]]
  * [[Testing with Rspec]]
- * [[Conforming to jsonapi.org]]
+ * [[Conforming to jsonapi.org format]]
 
 ## Features
 
