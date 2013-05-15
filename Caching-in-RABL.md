@@ -75,3 +75,8 @@ attributes :name, :email
 
 Caching can significantly speed up the rendering of RABL templates in production and is strongly recommended when possible.
 
+You can define your own caching engine by creating an object that responds to `fetch(key, cache_options, &block)` and setting the configuration option (see [the default engine](https://github.com/nesquena/rabl/blob/master/lib/rabl/cache_engine.rb))
+
+```ruby
+   config.cache_engine = SuperAdvancedCacheEngine.new
+```
