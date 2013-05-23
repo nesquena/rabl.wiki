@@ -10,7 +10,7 @@ In order to conform to the specification, we may want to disable the child root 
 
 ```ruby
 Rabl.configure do |config|
-  config.include_json_root = true
+  config.include_json_root = false
   config.include_child_root = false
 end
 ```
