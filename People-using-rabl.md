@@ -23,5 +23,6 @@ Incomplete list of known companies and people using RABL for APIs:
 | [Consignd](http://consignd.com) | Entire API |
 | [BackboneRails](http://www.backbonerails.com/) | Featured in Screencasts |
 | [PolkaSpots Supafly Wi-Fi](http://www.polkaspots.com/) | Entire Cucumber Tony API |
+| [Bountysource](https://www.bountysource.com/) | Entire API |
 
 And a lot more, since this list is woefully incomplete. If you use RABL, please add your company or name above.
