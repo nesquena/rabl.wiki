@@ -1,4 +1,4 @@
-When creating APIs, you should strive manage complexity by using plain old ruby objects and presenters. RABL is a view and like all views, one of the [first principles of web development](http://fabrizioregini.info/blog/2012/04/14/design-advices-for-rails-rookies/) is to keep complex logic out of views. Keep complex logic in a [well-organized object that is well-testable](http://davidsommers.com/2012/07/27/testing-in-isolation-example-with-rabl.html).
+When creating APIs, you should strive to manage complexity by using plain old ruby objects and presenters. RABL is a view and like all views, one of the [first principles of web development](http://fabrizioregini.info/blog/2012/04/14/design-advices-for-rails-rookies/) is to keep complex logic out of views. Keep complex logic in a [well-organized object that is well-testable](http://davidsommers.com/2012/07/27/testing-in-isolation-example-with-rabl.html).
 
 ## Quick Start
 
