@@ -23,7 +23,7 @@ describe ApplicationsController do
           post :create, json
 
           Application.count.should == 0
-          response.status.should eq(403)
+          response.status.should eq(401)
           JSON.parse(response.body)["status"].should == "error"
           JSON.parse(response.body)["message"].should =~ /authorized/
         end 
