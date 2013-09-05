@@ -12,6 +12,12 @@ Additionally, if you want Vim to highlight RABL DSL methods, create a `~/.vim/af
 au BufRead,BufNewFile *.rabl syn keyword rubyRabl node attribute object child collection attributes glue extends
 au BufRead,BufNewFile *.rabl hi def link rubyRabl Function
 ```
+
+If you're using a plugin manager such as [Pathogen][pathogen], you can use the (tiny) [vim-rabl plugin][vim-rabl].
+
+[pathogen]: https://github.com/tpope/vim-pathogen
+[vim-rabl]: https://github.com/yaymukund/vim-rabl
+
 ## Sublime Text 2
 
 To make Sublime Text 2 treat `.rabl` files as `.rb` files, use [rabl syntax highlighter](https://github.com/nickgartmann/rabl-syntax-highlighter)
