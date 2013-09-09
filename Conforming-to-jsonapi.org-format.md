@@ -1,6 +1,6 @@
 # Conforming to JSON API format
 
-There is a new attempt to standardize the JSON format of APIs in order to establish predictability and consistency at [jsonapi.org](http://jsonapi.org/reading/). This is a guide to adhering to the jsonapi.org conventions using RABL templating.
+There is a new attempt to standardize the JSON format of APIs in order to establish predictability and consistency at [jsonapi.org](http://jsonapi.org/). This is a guide to adhering to the jsonapi.org conventions using RABL templating.
 
 For the time being, this guide assumes "ID-Based JSON API" rather than Link based but either approach should be pretty straightforward.
 
