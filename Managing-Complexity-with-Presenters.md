@@ -15,9 +15,8 @@ object @post
 
 attributes :title, :body
 
-child :author do
-  # root_object is a hack for accessing @post
-  attribute :name => :author_name unless root_object.author == current_user
+child :author do |post|
+  attribute :name => :author_name unless post.author == current_user
 end
 
 node :publication_date do |post|
