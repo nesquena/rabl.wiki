@@ -2,7 +2,7 @@ There are a few ways to re-use templates:
 
 ## Partial
 
-Partial is used to access the representation of another object for use in `node`:
+`partial` is used to access the representation of another object for use in `node`:
 
 ```ruby
 object @post
@@ -16,7 +16,7 @@ end
 
 ## Extends
 
-Extends is used to inherit from another template:
+`extends` is used to inherit from another template:
 
 ```ruby
 object @post
@@ -28,7 +28,7 @@ end
 
 ## When to use Partials and Extends together
 
-Partials allow you to reuse templates *for* multiple objects and extends allow you to reuse templates *from* multiple templates.
+`partial` allows you to reuse templates *for* multiple objects and `extends` allows you to reuse templates *from* multiple templates.
 
 ```ruby
 # users/show.rabl
