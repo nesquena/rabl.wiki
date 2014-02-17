@@ -98,9 +98,11 @@ In RABL, assuming the model relationships are setup, this can be done with the f
 # app/views/posts/show.rabl
 collection [@post] => :posts
 attributes :id, :title
-child @post => :links do
-  node(:author)   { @post.author_id }
-  node(:comments) { @post.comments_ids }
+node :links do |post|
+  {
+    author: post.author_id,
+    comments: post.comment_ids
+  }
 end
 ```
 
