@@ -1,5 +1,3 @@
-# Caching in RABL
-
 Caching works by saving the entire template output to the configured cache_store in your application. Note that caching is currently **only available** for
 Rails but support for other frameworks is planned in a future release.
 
