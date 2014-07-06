@@ -4,6 +4,7 @@ Incomplete list of known companies and people using RABL for APIs:
 | ------- | -------------------------------   |
 | [10,000ft](http://www.10000ft.com) | Entire API |
 | [24PullRequests](https://github.com/andrew/24pullrequests) | API for project |
+| [Airbrake.io](https://airbrake.io) |Rails API |
 | [AlphaGov UK](https://github.com/alphagov/govuk_content_api) | Entire Content API |
 | [BackboneRails](http://www.backbonerails.com/) | Featured in Screencasts |
 | [Bestmix](https://github.com/yatsu/bestmix) | Server API Layer |
