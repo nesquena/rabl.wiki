@@ -12,7 +12,7 @@ We 100% agree that serialization should be testable. RABL templates are testable
 
 Not at all true, many people use RABL for these purposes. Simply use `Rabl.render` to render templates [within any context](https://github.com/nesquena/rabl#rendering-templates-directly). Rabl works quite well outside of a controller context.
 
-**RABL is requires ActionView, Rails, or a controller to function**
+**RABL requires ActionView, Rails, or a controller to function**
 
 See above. This is simply not at all true. Simply use `Rabl.render` to render templates [in any context](https://github.com/nesquena/rabl#rendering-templates-directly). RABL can be used quite well outside of a controller context.
 
