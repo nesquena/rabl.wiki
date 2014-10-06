@@ -31,6 +31,6 @@ Rabl.configure do |config|
 end
 ```
 
-Note that the Rails engines are stored under the Rails root directory, e.g. engines/<engine_name>.
+Note that the Rails engines are stored under the Rails root directory, e.g. engines/my_engine_name.
 
 If you have any other information regarding engines and RABL, please add that here.
