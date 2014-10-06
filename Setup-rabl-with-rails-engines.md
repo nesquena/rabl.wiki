@@ -16,4 +16,21 @@ or add rabl to your application Gemfile:
 gem 'rabl'
 ```
 
+## Rails 3.x
+
+If you still get **Cannot find rabl template** errors when e.g. using Rails Engines in Rails 3.x, use this code to help Rabl find the views:
+```ruby
+# config/initializers/rabl.rb
+require 'rabl'
+Rabl.configure do |config|
+  Dir['engines/*'].each do |name|
+    name = name.sub('engines/', '')
+    path = Rails.root.join('engines', name, 'app', 'views')
+    config.view_paths << path
+  end
+end
+```
+
+Note that the Rails engines are stored under the Rails root directory, e.g. engines/<engine_name>.
+
 If you have any other information regarding engines and RABL, please add that here.
