@@ -66,7 +66,7 @@ setting a `bson_engine` will cause an exception to be raised.
 
 ## Plist ##
 
-Rabl also includes optional support for [Plist](http://developer.apple.com/library/mac/#documentation/Cocoa/Conceptual/PropertyLists/Introduction/Introduction.html]) serialization format using the [plist gem](http://plist.rubyforge.org/).
+Rabl also includes optional support for [Plist](http://developer.apple.com/library/mac/#documentation/Cocoa/Conceptual/PropertyLists/Introduction/Introduction.html) serialization format using the [plist gem](http://plist.rubyforge.org/).
 To enable, include the plist gem in your project's Gemfile. Then use Rabl as normal with the `plist` format (akin to other formats).
 
 ```ruby
