@@ -27,5 +27,6 @@ Incomplete list of known companies and people using RABL for APIs:
 | [shopqi](https://github.com/saberma/shopqi) | Entire API |
 | [Teambox](http://teambox.com) | Entire APIv2 |
 | [ContentKingdom](http://contentkingdom.co) | Entire API |
+| [Uski](https://www.uski.co) | Entire API |
 
 And a lot more, since this list is woefully incomplete. If you use RABL, please add your company or name above.
