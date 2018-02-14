@@ -32,7 +32,7 @@ node :car do
   extends "cars/show", object: car
 end
 ```
-This can come in handy if you're rendering if you're rendering templates from different contexts and the method cannot be inferred.
+This can come in handy if you're rendering templates from different contexts and the method cannot be inferred.
 
 ## When to use Partials and Extends together
 
