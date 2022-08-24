@@ -26,14 +26,6 @@ child :categories do
 end
 ```
 
-You can also pass an object to `extends`, for example:
-```ruby
-node :car do
-  extends "cars/show", object: car
-end
-```
-This can come in handy if you're rendering templates from different contexts and the method cannot be inferred.
-
 The `except` option can be provided to exclude attributes from the parent template.
 ```ruby
 # products/show.rabl
@@ -42,6 +34,14 @@ attributes :name, :dimensions, :weight, :price
 # free_products/show.rabl
 extends "products/show", except: :price
 ```
+
+You can also pass an object to `extends`, for example:
+```ruby
+node :car do
+  extends "cars/show", object: car
+end
+```
+This can come in handy if you're rendering templates from different contexts and the method cannot be inferred.
 
 ## When to use Partials and Extends together
 
